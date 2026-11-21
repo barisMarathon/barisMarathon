@@ -1,63 +1,25 @@
-<h1 align="center">Hi 👋, I'm Ahmet Barış Güzeltaş</h1>
-<h3 align="center">A passionate developer from Turkey</h3>
-<h3>  </h3>
-
-
-<img align="right" src="https://miro.medium.com/v2/resize:fit:1358/1*gReLR6hZjwyBxHmfLN1AVw.gif" width=250 height=250 >
-
+<h1 align="center">Hi, I'm Barış </h1>
+<p align="center"><b>DevOps / Platform Engineer</b> · Istanbul</p>
 
 <p align="center">
-  <img align="left" src="https://media4.giphy.com/media/JqmupuTVZYaQX5s094/200w.gif?cid=6c09b95266gzgds4ny4nnrdgq56vxalwtdd6bo9w411tkw4g&ep=v1_gifs_search&rid=200w.gif&ct=g" width=250 height=250 >
-</p>
-<p>
-
-</p>
-<p align="center">
-  🌱 I’m currently learning <strong>Kubernetes</strong>
-</p>
-<p>
-
-</p>
-<p align="center">
-  💬 Ask me about <strong>Deployments</strong>
-</p>
-<p>
-
-</p>
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://tr.linkedin.com/in/ahmet-barış-güzeltaş-bba295324" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/LinkedIn_icon_circle.svg" alt="LinkedIn" height="30" width="30">
-  </a>
-  <a href="mailto:barisguzeltas4@yahoo.com" target="_blank">
-    <img  src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail" height="30" width="40">
-  </a>
+  <a href="https://tr.linkedin.com/in/ahmet-barış-güzeltaş-bba295324"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:barisguzeltas4@yahoo.com"><img src="https://img.shields.io/badge/Email-6001D2?style=for-the-badge&logo=yahoo&logoColor=white"/></a>
 </p>
 
+I work on infrastructure and DevOps: running Kubernetes, standing up Proxmox nodes
+and making deployments repeatable. My goal is to turn infrastructure into platforms
+developers can use on their own.
 
+- 🎓 B.Sc. Computer Science & Engineering, Sabancı University (2026)
+- 🛠️ Infrastructure & DevOps engineer
 
+## Tech stack
 
-<h3 align="center">Languages and Tools:</h3>
+**Infrastructure & DevOps**
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://github.com/laravel/art/blob/master/laravel-logo.svg" alt="laravel" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="dart" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-</div>
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,azure,aws,linux,githubactions,gitlab,git" />
+<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white" height="28"/>
 
+**Languages & web**
 
-
-
-
-<p align="center">
-  <img  src="https://github-readme-stats.vercel.app/api/top-langs?username=barismarathon&show_icons=true&locale=en&layout=compact" alt="barismarathon" height="250" width="250"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,bash,js,nodejs,express,react,mongodb" />
