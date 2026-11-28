@@ -13,6 +13,15 @@ developers can use on their own.
 - 🎓 B.Sc. Computer Science & Engineering, Sabancı University (2026)
 - 🛠️ Infrastructure & DevOps engineer
 
+## Projects
+
+- **[devops-marathon](https://github.com/barisMarathon/devops-marathon-gitops)**: my own platform on k3s.
+  Ansible-provisioned VPS, Argo CD GitOps, and CI that takes every merge to production
+  automatically. Wildcard TLS, Tailscale-only admin access.
+- **[KubeNotes](https://github.com/barisMarathon/kubenotes)**: team notes pinned to Kubernetes
+  resources plus a live cluster map. Go, Templ and HTMX with read-only RBAC.
+  Live at [kubenotes.devopsdelisi.fun](https://kubenotes.devopsdelisi.fun).
+
 ## Tech stack
 
 **Infrastructure & DevOps**
@@ -22,4 +31,4 @@ developers can use on their own.
 
 **Languages & web**
 
-<img src="https://skillicons.dev/icons?i=python,bash,js,nodejs,express,react,mongodb" />
+<img src="https://skillicons.dev/icons?i=go,python,bash,js,nodejs,express,react,mongodb" />
