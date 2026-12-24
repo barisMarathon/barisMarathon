@@ -1,34 +1,47 @@
-<h1 align="center">Hi, I'm Barış </h1>
-<p align="center"><b>DevOps / Platform Engineer</b> · Istanbul</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+  <img src="assets/hero.webp" width="100%" alt="Ahmet Barış Güzeltaş. DevOps / Platform engineer in Istanbul. I build platforms that keep running. Runners follow a blue line painted down the road.">
+</picture>
 
-<p align="center">
-  <a href="https://tr.linkedin.com/in/ahmet-barış-güzeltaş-bba295324"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:barisguzeltas4@yahoo.com"><img src="https://img.shields.io/badge/Email-6001D2?style=for-the-badge&logo=yahoo&logoColor=white"/></a>
-</p>
+Big marathons paint a blue line on the road. Runners drift and drop out, but the line stays where it is.
+I build platforms on the same idea: define how things should run, and let the system return to it.
 
-I work on infrastructure and DevOps: running Kubernetes, standing up Proxmox nodes
-and making deployments repeatable. My goal is to turn infrastructure into platforms
-developers can use on their own.
-
-- 🎓 B.Sc. Computer Science & Engineering, Sabancı University (2026)
-- 🛠️ Infrastructure & DevOps engineer
+<a href="mailto:barisguzeltas4@yahoo.com"><img src="assets/email.png" height="40" alt="Email me"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ahmet-bar%C4%B1%C5%9F-g%C3%BCzelta%C5%9F-bba295324"><img src="assets/linkedin.png" height="40" alt="LinkedIn"></a>
 
 ## Projects
 
-- **[devops-marathon](https://github.com/barisMarathon/devops-marathon-gitops)**: my own platform on k3s.
-  Ansible-provisioned VPS, Argo CD GitOps, and CI that takes every merge to production
-  automatically. Wildcard TLS, Tailscale-only admin access.
-- **[KubeNotes](https://github.com/barisMarathon/kubenotes)**: team notes pinned to Kubernetes
-  resources plus a live cluster map. Go, Templ and HTMX with read-only RBAC.
-  Live at [kubenotes.devopsdelisi.fun](https://kubenotes.devopsdelisi.fun).
+### [devops-marathon](https://github.com/barisMarathon/devops-marathon-gitops)
 
-## Tech stack
+My personal Kubernetes platform, declared in Git. Argo CD delivers every merge.
 
-**Infrastructure & DevOps**
+### [KubeNotes](https://github.com/barisMarathon/kubenotes)
 
-<img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,azure,aws,linux,githubactions,gitlab,git" />
-<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white" height="28"/>
+An open-source tool that pins team notes to a live map of a Kubernetes cluster.
 
-**Languages & web**
+<a href="https://kubenotes.devopsdelisi.fun/map"><img src="assets/site.png" height="36" alt="Go to the KubeNotes site"></a>
 
-<img src="https://skillicons.dev/icons?i=go,python,bash,js,nodejs,express,react,mongodb" />
+### [AI Website Deployer](https://github.com/barisMarathon/ai-site-deployer)
+
+Generates a website from a prompt and deploys it to Azure with Terraform.
+
+## What I run with
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-still.webp">
+  <img src="assets/stack.webp" width="100%" alt="Kubernetes, Helm, Argo CD, Terraform, Ansible, Proxmox, Prometheus, Loki, Grafana, Go and Python, painted on the road beside the runners.">
+</picture>
+
+## The course so far
+
+- **CPI Teknoloji**, Computer Engineer (DevOps / Platform), 2026 to now
+- **SabancıDx**, Cloud Engineering Intern, 2025
+- **Urth AI**, UI Development Intern, 2024
+- **Sabancı University**, B.Sc. Computer Science and Engineering, 2021 to 2026
+
+<a href="mailto:barisguzeltas4@yahoo.com">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/finish-still.webp">
+  <img src="assets/finish.webp" width="100%" alt="Finish. Let’s talk about what’s next.">
+</picture>
+</a>
