@@ -8,5 +8,5 @@
   <a href="https://kubenotes.devopsdelisi.fun/map">KubeNotes</a> ·
   <a href="https://github.com/barisMarathon/ai-site-deployer">AI Website Deployer</a> ·
   <a href="https://www.linkedin.com/in/ahmet-bar%C4%B1%C5%9F-g%C3%BCzelta%C5%9F-bba295324">LinkedIn</a> ·
-  <a href="mailto:barisguzeltas4@yahoo.com">Email</a>
+  <a href="mailto:barisguzeltas@yahoo.com">Email</a>
 </p>
