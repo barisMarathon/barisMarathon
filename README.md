@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://baris.devopsdelisi.fun"><b>Visit my site</b></a> ·
   <a href="https://github.com/barisMarathon/devops-marathon-gitops">devops-marathon</a> ·
   <a href="https://kubenotes.devopsdelisi.fun/map">KubeNotes</a> ·
   <a href="https://github.com/barisMarathon/ai-site-deployer">AI Website Deployer</a> ·
